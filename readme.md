@@ -49,7 +49,8 @@ python main.py
 ```
 
 1. Selecciona un modelo GLTF desde el diálogo de archivos (partirá en el directorio app/assets por defecto)
-2. Se abren dos ventanas: Una de las
+2. Se abren dos ventanas: Una donde se visualiza tu modelos 3d y otra con un panel interactivo.
+3. Manipula tu modelo con el panel de control.
 
 ## Añadir modelos personalizados a la aplicación
 
